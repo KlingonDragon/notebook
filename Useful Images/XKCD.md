@@ -7,6 +7,7 @@ ID|Image|URL|Useful For
 446|![](https://imgs.xkcd.com/comics/in_popular_culture.png)|`https://imgs.xkcd.com/comics/in_popular_culture.png`|Wikipedia is not the place for trivia
 558|![](https://imgs.xkcd.com/comics/1000_times.png)|`https://imgs.xkcd.com/comics/1000_times.png`|Million ≠ Billion
 627|![](https://imgs.xkcd.com/comics/tech_support_cheat_sheet.png)|`https://imgs.xkcd.com/comics/tech_support_cheat_sheet.png`|Tech Support
+1179|![](https://imgs.xkcd.com/comics/iso_8601.png)|`https://imgs.xkcd.com/comics/iso_8601.png`|ISO 8601
 1205|![](https://imgs.xkcd.com/comics/is_it_worth_the_time.png)|`https://imgs.xkcd.com/comics/is_it_worth_the_time.png`|Automate it?
 1289|![](https://imgs.xkcd.com/comics/simple_answers.png)|`https://imgs.xkcd.com/comics/simple_answers.png`|New technology isn't that scary
 1688|![](https://imgs.xkcd.com/comics/map_age_guide_large.png)|`https://imgs.xkcd.com/comics/map_age_guide_large.png`|Map Age
