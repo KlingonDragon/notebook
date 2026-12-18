@@ -9,7 +9,7 @@ A brief summary of the issues about which I most care and what I would do.
 - Legalise cannabs use but regulate it strongly with similar restrictions to tobacco or alcohol
 
 ## Defence
-- 4% of GDP 
+- 5% of GDP 
 - Nuclear Triad
 - National Service
     - Options to work in the NHS, emergency services, or other non combat jobs
@@ -20,7 +20,12 @@ A brief summary of the issues about which I most care and what I would do.
 ## Government & Democracy
 - More power to the devolved governments
 - Create a devolved English government
-- Reform the Lords Spiritual to include other faiths based on census data
+- Reform rather than abolish the House of Lords
+    - Retain an appointed upper chamber, reducing political patronage.
+    - Introduce ex officio members drawn from major institutions and organisations for their expertise, not as institutional representatives.
+    - Introduce a proportion of members selected by sortition (random lottery).
+    - Preserve the independence, dignity, and constitutional role of the chamber.
+    - Reform the Lords Spiritual to include other faiths based on census data
 
 ## Home Affairs
 - Return to 'bobby on the beat' community policing
